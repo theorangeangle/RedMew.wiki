@@ -53,6 +53,8 @@ What the team (mostly plague006) released in the second half of April was much b
 
 * QOL Changes Made: We disabled biter attacks in crashsite, after a note was left in our suggestions channel. We still listen to anything posted in there, but the last message is from November 19th, more than a month ago!
 
+![The early days of hive mind. It was a great month for beta testing!](https://cdn.discordapp.com/attachments/515161320384102401/568474124356419586/factorio_2019-04-18_18-24-10.png)
+>The early days of hive mind. It was a great month for beta testing!
 ## May
 
 May was the start of our (never-ending) project, [Miscellaneous Map Modificaions](https://github.com/Refactorio/RedMew/issues/906)
