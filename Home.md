@@ -136,3 +136,13 @@ In 2020 we plan to pour a lot of resources into making Space Race a great map to
 ## November
 
 After Halloween it's hard not to get in the holiday spirit, but for Thanksgiving we brought back our "Turkey Map"! Complete with a main course of turkey ore patches, a helping of US circa 1620 map generation, and a side of thanksgiving facts every 10 minutes printed in chat, it was a factorio feast to remember. And to help decorate, cutscenes were added to Crashsite along with some bug fixes. And based on demand from another old [video](https://www.youtube.com/watch?v=nhQdIwVbcdg), we re-made an old map for a slow but steady pilgrimage of players that come searching for one specific map. 
+
+* Notable map released: **Turkey** by *TheKid0Z*
+
+* QOL Changes made: *Cutscenes* to Crashsite, using multi-surface to not disrupt gameplay
+
+![If you zoom in, even the ore patches are getting in the spirit.](https://i.redd.it/16vqqgrjdd141.png)
+> Making peace for the natives, even for one day, was harder than expected.
+
+## December
+
