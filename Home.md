@@ -154,6 +154,8 @@ In the last week, we've been celebrating the holidays with our yearly **Christma
 
 * QOL Changes Made: Ongoing improvements to legacy maps with descriptions and save archives. Also, this Year in Review! 
 
+![A great map to cap off a great year.](https://i.imgur.com/agYoNi7.png)
+> A great map to cap off a great year.
 ## TLDR
 
 * We released a bunch of features, and made substantial additions to several maps in the portfolio that now includes over 100 unique files
