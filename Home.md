@@ -116,3 +116,23 @@ September was largely uneventful, unlike some of the movies that hit theaters. S
 
 ![Terraforming Danger Ores made a comeback in September! Maybe people just wanted to see the fall colors.](https://i.imgur.com/DN1SBVv.png) 
 > Terraforming Danger Ores made a comeback in September! Maybe people just wanted to see the fall colors.
+
+## October 
+
+Things picked back up a bit in October, where we nerded out over celebrating Issue/PR #1000. (In the context of github, an issue is a comment thread discussing something in general while a pull request/PR is someone requesting to add code to the scenario, sometimes involving a discussion). We added new maps like Hilbert Water Trap and took a second look at older things, like going through another sync of all our translation progress. The "Space Race" map came out into beta, and you might have seen it discussed earlier in this thread.
+
+In 2020 we plan to pour a lot of resources into making Space Race a great map to play, both for those that like direct combat and PvP action, those that only like to build and optimize, and those that want to do a little bit of both. In the current KOTH configuration, you win by launching a silo and lose by having your silo destroyed. If you're interested, you can:
+* Look at the inital PR [here](https://github.com/Refactorio/RedMew/pull/993)
+* Read our evolving feedback thread [here](https://github.com/Refactorio/RedMew/issues/996)
+* Join us for our weekly matches! We play **every Saturday at 16:00 and 20:00 UTC** and would love to have as many people as possible join us, to help work out any bugs and collect feedback.
+
+* Notable map released: **Space Race** by *SimonFlapse*
+
+* QOL Changes Made: We added descriptions to the first third of legacy maps, added pictures and even dug up their old saves, to show in one convenient place - the "Other Maps" guide.
+
+![Explainer of Space Race](https://cdn.discordapp.com/attachments/515161320384102401/645351233380548608/image0.jpg)
+> Here is Orange's attempt to explain Space Race in one image. It's easier to understand if you've played a round or two!
+
+## November
+
+After Halloween it's hard not to get in the holiday spirit, but for Thanksgiving we brought back our "Turkey Map"! Complete with a main course of turkey ore patches, a helping of US circa 1620 map generation, and a side of thanksgiving facts every 10 minutes printed in chat, it was a factorio feast to remember. And to help decorate, cutscenes were added to Crashsite along with some bug fixes. And based on demand from another old [video](https://www.youtube.com/watch?v=nhQdIwVbcdg), we re-made an old map for a slow but steady pilgrimage of players that come searching for one specific map. 
