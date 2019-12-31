@@ -10,3 +10,9 @@ In January, we started our beta testing program, to help with the development of
 * Notable map released: **Grid Bot Islands** by *Jayefuu* and **Terraforming Danger Ores** by grilledham 
 
 * QOL changes made: Our scoreboard (that little rocket icon) turned on for the first time, and loaders became enabled by default.
+
+![A picture of an early crash site map, circa 0.16. It's hard to believe the game looked so different less than a year ago!](https://cdn.discordapp.com/attachments/481573500818030603/536701000690696195/unknown.png)
+> A picture of an early crash site map, circa 0.16. It's hard to believe the game looked so different less than a year ago!
+## Febuary
+
+February got off to a strong start with out
