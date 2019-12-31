@@ -21,6 +21,7 @@ This core change to our scenario also allowed us to make otherwise difficult cha
 
 ![One of the things that broke was our server during 1000 Yard Stare - but not right away!](https://i.imgur.com/StITxmX.png)
 > One of the things that broke was our server during 1000 Yard Stare - but not right away!
+
 That's why we got most of our events out of the way with sweet, stable 0.16 - notably, the **Prehistoric Factorio** MMO which proved that it is in fact possible to launch a rocket with no electric miners or inserters used to build a factory. People thought that was too easy, and we followed it up a week later with the Thousand Yard Stare! The 1000 Yard Stare was an *interesting* event to say the least, and we all learned some valuable lessons along the way.
 * Notable map released: **1000 Yard Stare** by Plague006
 
