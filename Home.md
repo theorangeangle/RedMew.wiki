@@ -50,7 +50,9 @@ We (mostly Orange) decided it was a good idea to celebrate April Fool's day with
 ![The only surviving screenshot of the "Project Ping-win" map.](https://i.imgur.com/ND64FaV.png)
 > The only surviving screenshot of the "Project Ping-win" map. Almost as much chaos as the end of a Space Race battle!
 
-What the team (mostly plague006) released in the second half of April was much better than the first - our biter attack module, and the quickbar saving feature! It's hard to believe that you can't set your quickbar/hotbar on one map and have it stay the same on another in vanilla factorio, so we will do it for you, at no charge! If you type `/quick-bar-save` on **any** redmew-hosted map, your filters will be synced, and *automatically loaded on any future redmew-hosted maps* to save yourself some time, and get straight into the game. This is probably our most under-utilized feature (only 26 out of over several thousand users have set *anything*) and we would love it if you gave the feature a try, the next time you're online.
+What the team (mostly plague006) released in the second half of April was much better than the first - our biter attack module, and the quickbar saving feature! It's hard to believe that you can't set your quickbar/hotbar on one map and have it stay the same on another in vanilla factorio, so we will do it for you, at no charge! 
+
+Just by typing `/quick-bar-save` on **any** redmew-hosted map, your filters will be synced, and *automatically loaded on any future redmew-hosted maps* to save yourself some time, and get straight into the game. This is probably our most under-utilized feature (only 26 out of over several thousand users have set *anything*) and we would love it if you gave the feature a try, the next time you're online.
 
 * Notable map released: RedMew was the (unofficial) home of **Hive Mind** (a mod by Klonan) beta testing during the Spring of 2019.
 
@@ -60,4 +62,15 @@ What the team (mostly plague006) released in the second half of April was much b
 >The early days of hive mind. It was a great month for beta testing!
 ## May
 
-May was the start of our (never-ending) project, [Miscellaneous Map Modificaions](https://github.com/Refactorio/RedMew/issues/906)
+May was the start of our (never-ending) project, [Miscellaneous Map Modificaions](https://github.com/Refactorio/RedMew/issues/906). The goal was to go through our entire map catalog (over 100 unique .lua map files in the scenario), making sure that at the very least each one of them loaded as expected. Some maps in our catalog are over two years old (an eternity in factorio time) and have gone through several major version updates, so it was important to make sure the experience for the end-use was still bearable. 
+
+If you were looking closely at the launch of our vanilla maps from May onwards, you could see that we started to follow a trend of going down the alphabet. The project, believe it or not, is still a WIP! You can check out the progress on our [Other Maps Portal](https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Everything-Else), which has the goal of providing detailed documentation on every map in our scenario. In 2020, documentation will continue to be a focus! While you're reading this article on our Wiki, feel free to check out some of the others (the sidebar is on your right), and maybe even try to test something out for yourself!
+
+* Notable map released: **Rocky Road** by *TheOrangeAngle*
+
+* QOL Changes Made: Based on feedback from the quick bar sync, we started to automatically sync your player color between maps. Scores were also made prettier, in continuing improvements to the Diggy scenario.
+
+![Rocky Road got off to a rocky start.](https://i.imgur.com/Ijb8I0b.png)
+>Rocky Road got off to a rocky start. Apparently building a factory from inside a car is harder than you think!
+
+## June 
