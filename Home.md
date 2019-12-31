@@ -112,4 +112,7 @@ September was largely uneventful, unlike some of the movies that hit theaters. S
 
 * Notable map released: **Krastorio Rail Grid** by *Soggs*
 
-* QOL Changes Made: The cutscenes! We also fixed a lot of lingering bugs and started work increased Wiki documentation. 
+* QOL Changes Made: The cutscenes! We also fixed a lot of lingering bugs and started work increased Wiki documentation.
+
+![Terraforming Danger Ores made a comeback in September! Maybe people just wanted to see the fall colors.](https://i.imgur.com/DN1SBVv.png) 
+> Terraforming Danger Ores made a comeback in September! Maybe people just wanted to see the fall colors.
