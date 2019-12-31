@@ -29,3 +29,16 @@ That's why we got most of our events out of the way with sweet, stable 0.16 - no
 
 ![How do you smelt steel compactly without long-handed inserters?](https://cdn.discordapp.com/attachments/139677590393716737/541275511381295106/unknown.png)
 > Make some steel inline without red inserters, they said. It'll be easy, they said.
+
+## March
+
+With 0.17 hot off the presses, we spent the first week mostly fixing bugs in the scenario, and finally got around to adding a helpdesk channel over on discord. If you ever need to get staff attention about something (a bad actor on one of the servers, asking for a reset, ban appeals) that is the place to go! We also reached out to the international community for help with localization of the scenario, so that factorio players all over the world can use the scenario in their native language! 
+> If you are interested in helping out with the localization process, we have a page on [Crowdin](https://crowdin.com/project/redmew) that you can get started on! We plan to do an extensive check and subsequent merge of current translations in early 2020.
+
+Our other major change was that biters now changed... with *hail hydra*! Depending on who you ask, it might be someone's most loved or hated feature. 
+* Notable map released: **Quadrants** by SimonFlapse
+
+* QOL Changes Made: We added subtle onboarding nudges and documentation ingame, for those who needed a little help getting started. A lot of updates were also made to crashsite!
+
+![Compilatron was not the spidertron we wanted, but the friendly robot we all needed.](https://cdn.discordapp.com/attachments/481573500818030603/551433671186579466/unknown.png)
+> Compilatron was not the spidertron we have wanted, but the that cute face will live on for years to come. 
