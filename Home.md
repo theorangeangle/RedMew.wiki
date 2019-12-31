@@ -13,6 +13,8 @@ In January, we started our beta testing program, to help with the development of
 
 ![A picture of an early crash site map, circa 0.16. It's hard to believe the game looked so different less than a year ago!](https://cdn.discordapp.com/attachments/481573500818030603/536701000690696195/unknown.png)
 > A picture of an early crash site map, circa 0.16. It's hard to believe the game looked so different less than a year ago!
-## Febuary
+## February
 
-February got off to a strong start with out
+February got off to a strong start with our largest one-time change to the codebase (I promise all the months aren't like this!), with `map_selection.lua`. If you've ever downloaded our scenario (or just joined a MP game and then gone back to tinker with it later) and wanted to play a map for yourself, it's likely you've had to interact with it. The premise is simple: You edit one line of text to select the map you want, and then load the scenario directly in Factorio, with the goal of being easy to use and other settings available in an advanced `config.lua` file. 
+
+This core change to our scenario also allowed us to make otherwise difficult changes, like moving all maps into one directory and automatically release working versions of our scenario each night. The [User Guide](https://github.com/Refactorio/RedMew/wiki/User-guide) in preparation for a big Factorio milestone - the 0.17 release! 
