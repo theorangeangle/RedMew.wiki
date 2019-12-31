@@ -107,6 +107,9 @@ August was the month of relaxation, partly to enjoy a mostly bug-free factorio (
 
 ## September 
 
-September was largely uneventful, unlike some of the movies that hit theaters. Speaking of movies, the one feature we did add was cutscenes! 
+September was largely uneventful, unlike some of the movies that hit theaters. Speaking of movies, the one feature we did add was cutscenes! Starting with Diggy (and later with Crash Site) we added a cutscene played when you join the game, that explains first how our scenario works (it can be a bit of a learning curve from vanilla) and then how the specific map is unique and presents its own sharp challenges. You can watch the video [here](https://youtu.be/7V5F-l6eg9Q?t=40) or click the image below to play it on YouTube. 
+[![Video](https://i.ytimg.com/vi/7V5F-l6eg9Q/maxresdefault.jpg)](https://youtu.be/7V5F-l6eg9Q?t=40)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7V5F-l6eg9Q?controls=0&amp;start=40" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+* Notable map released: **Krastorio Rail Grid** by *Soggs*
+
+* QOL Changes Made: The cutscenes! We also fixed a lot of lingering bugs and started work increased Wiki documentation. 
