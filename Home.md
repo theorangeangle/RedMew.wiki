@@ -98,3 +98,15 @@ July is the halfway point of 2019, and this month a lot of the Refactorio team (
 > The premise of Gridlock was that each day a server (box) would open up, and it would suit both the players who like killing bugs and the players who like killing inefficiencies back at the factory. Internally, we spent a lot of time trying to stop the servers from killing themselves. 
 
 ## August
+
+August was the month of relaxation, partly to enjoy a mostly bug-free factorio (and mostly working scenario) and partly because we were all burnt out from Gridlock. RedMew took a dive back into our modded offerings, both with normal and PvP maps. We also tried to start putting out a weekly schedule, and then decided to just have Crash Site and Diggy reset on an as-needed basis, running 24/7 otherwise. In 2020 we want to automate restarts, notably in Space Race and then in Diggy, Crash Site, and our other vanilla maps.
+
+* Notable map released: **RedMew Space Exploration** by *Soggs*
+
+* QOL Changes Made: We went back and renamed a lot of things on our [saves portal](https://redmew.com/saves) to be more user-friendly with the legacy saves.
+
+## September 
+
+September was largely uneventful, unlike some of the movies that hit theaters. Speaking of movies, the one feature we did add was cutscenes! 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7V5F-l6eg9Q?controls=0&amp;start=40" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
