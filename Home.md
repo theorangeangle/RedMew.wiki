@@ -88,6 +88,13 @@ In 2020, the pushes for improved documentation will start to lean towards using 
 
 ## July
 
-July is the halfway point of 2019, and from here a lot of the Refactorio team (RedMew is the scenario made by [Refactorio](https://github.com/Refactorio/), who also make the [FactorioWebInterface](https://github.com/Refactorio/FactorioWebInterface)) 
+July is the halfway point of 2019, and this month a lot of the Refactorio team (RedMew is the scenario made by [Refactorio](https://github.com/Refactorio/), who also make the [FactorioWebInterface](https://github.com/Refactorio/FactorioWebInterface)) went to go over and help with the yearly Clusterio event, "The Gridlock Cluster". Now slated for its third year in 2020, Clusterio brings together staff and players from all across the factorio hosting community with the goal of building a factory so large, it has to be spread out across multiple servers. You can read more about it [here](https://www.reddit.com/r/factorio/comments/c98wui/the_gridlock_cluster_a_clusterio_based_event/). 
 
+* Notable map released: **Crash Site Desert** by *grilledham*
 
+* QOL Changes Made: We made a snake map, to be used in "lobby" maps when there is waiting for whatever reason. It's pretty fun, and brings back our old friend Compilatron!
+
+![In the picture, each box is a server.](https://i.imgur.com/NWs4OeT.png)
+> The premise of Gridlock was that each day a server (box) would open up, and it would suit both the players who like killing bugs and the players who like killing inefficiencies back at the factory. Internally, we spent a lot of time trying to stop the servers from killing themselves. 
+
+## August
