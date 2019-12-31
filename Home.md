@@ -139,10 +139,23 @@ After Halloween it's hard not to get in the holiday spirit, but for Thanksgiving
 
 * Notable map released: **Turkey** by *TheKid0Z*
 
-* QOL Changes made: *Cutscenes* to Crashsite, using multi-surface to not disrupt gameplay
+* QOL Changes Made: *Cutscenes* to Crashsite, using multi-surface to not disrupt gameplay
 
 ![If you zoom in, even the ore patches are getting in the spirit.](https://i.redd.it/16vqqgrjdd141.png)
 > Making peace for the natives, even for one day, was harder than expected.
 
 ## December
 
+December is the season of final exams, and both player numbers and staff availability were lower as a result. That doesn't mean we weren't able to get things done though - like documentation on [how to make cutscenes](https://github.com/Refactorio/RedMew/wiki/Adding-Cutscenes) or a new map called [**Terra**](https://github.com/Refactorio/RedMew/pull/1011) by *T-A-R*. 
+
+In the last week, we've been celebrating the holidays with our yearly **Christmas Tree of Terror**, complete with gifts in the form of random cars scattered throughout the map, and the best gift of all - anonymity with our random name feature, which might have to take a trip back to Santa's workshop for another year. 
+
+* Notable map released: **Christmas 2019** by *The Refactorio Team*
+
+* QOL Changes Made: Ongoing improvements to legacy maps with descriptions and save archives. Also, this Year in Review! 
+
+## TLDR
+
+* We released a bunch of features, and made substantial additions to several maps in the portfolio that now includes over 100 unique files
+* There will be a larger focus on documentation, translation, and ideas in our [roadmap](https://github.com/Refactorio/RedMew/projects/10) to set us up for success in 2020
+* Stay tuned for events, we will be doing MMOs more often leading up to the release of Factorio in September!
