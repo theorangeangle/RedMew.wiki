@@ -74,3 +74,20 @@ If you were looking closely at the launch of our vanilla maps from May onwards, 
 >Rocky Road got off to a rocky start. Apparently building a factory from inside a car is harder than you think!
 
 ## June 
+
+Starting at the end of May and continuing through most of June was coverage of our Diggy scenario by none other than the content creator [Zisteau!](https://www.youtube.com/watch?v=2Bc_SBCmUfU). We had a big surge of players onto the server network, and thousands of visits to our scenario's download page. If you found out about us for the first time through Diggy, we're glad you're here! Despite some issues with installation (trying to install an experimental save on a stable version quickly puts you between a rock and a hard place) on our end, it was overall a resounding success, showing that the scenario designed for a Multiplayer environment could be adapted to singleplayer.
+
+In 2020, the pushes for improved documentation will start to lean towards using the scenario for single-player or co-op oriented hosting, as we see that a larger % of our userbase is not just from the multiplayer side. If you are using the scenario currently outside of a multiplayer enrivonment - please, let us know! We'd love to take in feedback regarding how to make our scenario more user-friendly to those not on our hosted servers. 
+
+* Notable map released: June was the month of **Jail Break**, a PvP mod by *MFerrari*. We will definitely bring back Jail Break for some further hosting in 2020, but currently Space Race is our primary PvP/Event oriented map.
+
+* QOL Changes Made: We added *Autofill* to automatically fill your gun turrets with ammo, but with a cost - all turrets have a delay from when placed to when they can become active. It's a balanced way of achieving what is otherwise an overpowered method of exterminating the biters.
+
+![Something else that came with popular demand: The research queue!](https://i.imgur.com/W3FG1j8.png)
+> Another example of the "voice of the people": The research queue was implemented!
+
+## July
+
+July is the halfway point of 2019, and from here a lot of the Refactorio team (RedMew is the scenario made by [Refactorio](https://github.com/Refactorio/), who also make the [FactorioWebInterface](https://github.com/Refactorio/FactorioWebInterface)) 
+
+
