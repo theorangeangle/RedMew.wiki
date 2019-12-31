@@ -42,3 +42,17 @@ Our other major change was that biters now changed... with *hail hydra*! Dependi
 
 ![Compilatron was not the spidertron we wanted, but the friendly robot we all needed.](https://cdn.discordapp.com/attachments/481573500818030603/551433671186579466/unknown.png)
 > Compilatron was not the spidertron we have wanted, but the that cute face will live on for years to come. 
+
+## April
+
+We (mostly Orange) decided it was a good idea to celebrate April Fool's day with several significant, but temporary changes to our discord and running servers. It didn't quite turn out as planned - I guess our vision wasn't 20/20. A lot of things are uncertain for the upcoming year, but our decision about what to do for April 1st isn't - no pranks that make it seem like anything serious has happened to our discord guild, server network or saves catalog. 
+
+What the team (mostly plague006) released in the second half of April was much better than the first - our biter attack module, and the quickbar saving feature! It's hard to believe that you can't set your quickbar/hotbar on one map and have it stay the same on another in vanilla factorio, so we will do it for you, at no charge! If you type `/quick-bar-save` on **any** redmew-hosted map, your filters will be synced, and *automatically loaded on any future redmew-hosted maps* to save yourself some time, and get straight into the game. This is probably our most under-utilized feature (only 26 out of over several thousand users have set *anything*) and we would love it if you gave the feature a try, the next time you're online.
+
+* Notable map released: RedMew was the (unofficial) home of **Hive Mind** (a mod by Klonan) beta testing during the Spring of 2019.
+
+* QOL Changes Made: We disabled biter attacks in crashsite, after a note was left in our suggestions channel. We still listen to anything posted in there, but the last message is from November 19th, more than a month ago!
+
+## May
+
+May was the start of our (never-ending) project, [Miscellaneous Map Modificaions](https://github.com/Refactorio/RedMew/issues/906)
